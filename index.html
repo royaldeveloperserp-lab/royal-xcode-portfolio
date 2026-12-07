@@ -13,7 +13,7 @@
     a{color:inherit;text-decoration:none}.wrap{width:min(var(--max),calc(100% - 40px));margin:auto}
     .nav{position:sticky;top:0;z-index:10;background:rgba(7,11,20,.86);backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}
     .navin{height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}
-    .brand{display:flex;align-items:center;gap:12px;font-weight:800;letter-spacing:.02em}.brand-logo{width:44px;height:44px;object-fit:contain;flex:0 0 auto;filter:drop-shadow(0 0 12px #d8b46a25)}
+    .brand{display:flex;align-items:center;gap:12px;font-weight:800;letter-spacing:.02em}.brand-logo{width:56px;height:56px;object-fit:contain;object-position:center;flex:0 0 56px;display:block;filter:drop-shadow(0 0 12px #d8b46a25)}
     .brand small{display:block;color:var(--muted);font-size:10px;letter-spacing:.18em;font-weight:600}
     .links{display:flex;align-items:center;gap:25px;color:#d0d8e6;font-size:14px}.links a:hover{color:var(--gold2)}
     .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:12px 18px;border:1px solid var(--gold);border-radius:10px;background:linear-gradient(135deg,var(--gold2),var(--gold));color:#10131b;font-weight:800;font-size:14px;transition:transform .2s,filter .2s}.btn:hover{transform:translateY(-2px);filter:brightness(1.05)}
@@ -32,15 +32,20 @@
     .cta{border:1px solid #d8b46a44;border-radius:22px;padding:42px;background:radial-gradient(ellipse at 100% 0%,#24457444,transparent 55%),linear-gradient(135deg,#111a2b,#0a101b);display:flex;justify-content:space-between;align-items:center;gap:24px}.cta h2{font-size:clamp(28px,4vw,42px);line-height:1.1;margin:8px 0}.cta p{color:var(--muted);margin:0;max-width:650px}
     footer{padding:28px 0;border-top:1px solid var(--line);color:var(--muted);font-size:12px}.foot{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap}
     @media(max-width:800px){.links{gap:12px}.links a:not(.btn){display:none}.grid{grid-template-columns:1fr}.split{grid-template-columns:1fr}.steps{grid-template-columns:1fr 1fr}.hero{padding:72px 0 58px}.cta{align-items:flex-start;flex-direction:column}}
-    @media(max-width:460px){.wrap{width:min(var(--max),calc(100% - 28px))}.navin{height:68px}.brand{font-size:13px}.brand small{font-size:9px}.brand-logo{width:40px;height:40px}.links .btn{padding:10px 12px;font-size:12px}.steps{grid-template-columns:1fr}.hero-meta{gap:12px;flex-direction:column}.card{min-height:unset;padding:23px}}
+    @media(max-width:460px){.wrap{width:min(var(--max),calc(100% - 28px))}.navin{height:68px}.brand{font-size:13px}.brand small{font-size:9px}.brand-logo{width:48px;height:48px;flex-basis:48px}.links .btn{padding:10px 12px;font-size:12px}.steps{grid-template-columns:1fr}.hero-meta{gap:12px;flex-direction:column}.card{min-height:unset;padding:23px}}
   </style>
 </head>
 <body>
   <header class="nav">
     <div class="wrap navin">
-      <a class="brand" href="#home" aria-label="Royal xCode Technologies home"><img class="brand-logo" src="assets/royal-expo-logo.svg" alt="Royal xCode Technologies logo"><span>ROYAL XCODE<small>TECHNOLOGIES</small></span></a>
+      <a class="brand" href="#home" aria-label="Royal xCode Technologies home">
+  <img class="brand-logo"
+       src="assets/royal-xcode-original.jpg.jpg"
+       alt="Royal xCode Technologies logo">
+  <span>ROYAL XCODE<small>TECHNOLOGIES</small></span>
+</a>
       <nav class="links" aria-label="Main navigation">
-        <a href="#solutions">Projects</a><a href="#expertise">Expertise</a><a href="#approach">Our process</a><a href="#about">About</a>
+       <a href="#qr-menu">QR Digital Menu</a><a href="#solutions">Projects</a><a href="#expertise">Expertise</a><a href="#approach">Our process</a><a href="#about">About</a>
         <a class="btn" href="#contact">Discuss a project ↗</a>
       </nav>
     </div>
@@ -55,7 +60,18 @@
         <div class="hero-meta"><span>Business-first technology</span><span>AI-enabled workflows</span><span>Connected operations</span></div>
       </div>
     </section>
-
+    <section id="qr-menu">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="kicker">Featured service · Digital hospitality</div>
+      <h2>QR Digital Menu for modern restaurants and hospitality businesses.</h2>
+      <p>Make your menu accessible through a simple QR code. Give customers a convenient digital menu experience while keeping your business information organized and easy to access.</p>
+      <div class="actions">
+        <a class="btn" href="https://sites.google.com/view/royalxcodetechnologiescorporat/full-page-embed" target="_blank" rel="noopener noreferrer">Explore QR Digital Menu ↗</a>
+      </div>
+    </div>
+  </div>
+</section>
     <section id="solutions">
       <div class="wrap">
         <div class="section-head"><div class="kicker">Selected projects</div><h2>Software and automation built around real workflows.</h2><p>A concise view of selected Royal xCode initiatives. Each project is labelled by its current stage; concepts and prototypes are not presented as finished products.</p></div>
@@ -114,7 +130,22 @@
       </div>
     </section>
   </main>
-  <footer><div class="wrap foot"><span><img class="brand-logo" src="assets/royal-expo-logo.svg" alt="" width="28" height="28" style="vertical-align:middle;margin-right:8px"> © <span id="year"></span> Royal xCode Technologies. All rights reserved.</span><span>AI · Automation · Business Technology</span></div></footer>
-  <script>document.getElementById("year").textContent = new Date().getFullYear();</script>
+<footer>
+  <div class="wrap foot">
+    <span>
+      <img class="brand-logo"
+           src="assets/royal-xcode-original.jpg.jpg"
+           alt="Royal xCode Technologies logo"
+           width="28"
+           height="28"
+           style="vertical-align:middle;margin-right:8px">
+      © <span id="year"></span> Royal xCode Technologies. All rights reserved.
+    </span>
+    <span>AI · Automation · Business Technology</span>
+  </div>
+</footer>
+<script>
+  document.getElementById("year").textContent = new Date().getFullYear();
+</script>
 </body>
 </html>
